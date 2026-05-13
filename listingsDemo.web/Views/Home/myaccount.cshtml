@@ -1,0 +1,24 @@
+﻿@Model HomeviewModel
+        <div class="row">
+            <div class="col-md-6 offset-md-3">
+        <div class="bg-light rounded-3 p-5 mt-3">
+@foreach (var lisitng in Model.listings)
+{
+                            <h5>Listed by @lisitng.Name</h5>
+                        <h5>Listed on @lisitng.DateCreated.Date.ToShortDateString()</h5>
+                        <h5>Phone Number: @lisitng.PhoneNumber</h5>
+                        <h3>detailes:</h3>
+                        <p>
+                            @lisitng.Text
+                        </p>
+                     
+                        
+                            <form method="post" action="/home/delete">
+                                <input type="hidden" name="id" value="@lisitng.Id"/>
+                                <button class="btn btn-danger">Delete</button>
+                          
+  
+                    </form>
+                }
+                
+                

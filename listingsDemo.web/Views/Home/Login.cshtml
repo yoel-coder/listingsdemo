@@ -1,0 +1,55 @@
+﻿@Model HomeviewModel
+
+<body>
+    <h1>@Model.message</h1>
+    <header>
+        <nav b-gyvb0mk0dj="" class="navbar navbar-expand-sm navbar-dark fixed-top bg-dark border-bottom box-shadow">
+            <div b-gyvb0mk0dj="" class="container">
+                <a class="navbar-brand" href="/">SimpleAdsAuth.Web</a>
+                <button b-gyvb0mk0dj="" class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span b-gyvb0mk0dj="" class="navbar-toggler-icon"></span>
+                </button>
+                <div b-gyvb0mk0dj="" class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul b-gyvb0mk0dj="" class="navbar-nav flex-grow-1">
+                        <li b-gyvb0mk0dj="" class="nav-item">
+                            <a class="nav-link text-light" href="/">Home</a>
+                        </li>
+                        <li b-gyvb0mk0dj="" class="nav-item">
+                            <a class="nav-link text-light" href="/Home/NewAd">New Ad</a>
+                        </li>
+                        <li b-gyvb0mk0dj="" class="nav-item">
+                            <a class="nav-link text-light" href="/Account/Login">Log in</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div b-gyvb0mk0dj="" class="container" style="margin-top:80px;">
+        <main b-gyvb0mk0dj="" role="main" class="pb-3">
+            <div class="row" style="min-height: 80vh; display:flex; align-items: center;">
+
+                <div class="col-md-6 offset-md-3 bg-light p-4 rounded shadow">
+                    <h1>Login!</h1>
+                    <form method="post" action="/Home/login">
+                        <input type="text" class="form-control" name="email" placeholder="Email" fdprocessedid="l46mu2">
+                        <br>
+                        <input type="password" class="form-control" name="password" placeholder="Password" fdprocessedid="k7at4">
+                        <br>
+                        <button class="btn btn-primary w-100 btn-lg" fdprocessedid="elzp9">Login</button>
+                        <a href="/Home/SignUp">Don't have an account? Sign up here!</a>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/site.js?v=BxFAw9RUJ1E4NycpKEjCNDeoSvr4RPHixdBq5wDnkeY"></script>
+
+
+
+    <span id="PING_CONTENT_APS_BALLOON" style="display: none;"></span>
+    <span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span>
+</body>
